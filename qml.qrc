@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/Base/BaseButton.qml</file>
+        <file>qml/Base/BaseRadioButton.qml</file>
+        <file>qml/Base/BaseText.qml</file>
+        <file>qml/Base/BaseTextField.qml</file>
+        <file>qml/Base/BaseButtonHeader.qml</file>
+        <file>qml/Base/BaseButton2.qml</file>
+        <file>qml/ScreenHome.qml</file>
+        <file>qml/ScreenSetting.qml</file>
+        <file>qml/ParameterSetting.qml</file>
+        <file>qml/Base/BaseComboBox.qml</file>
+    </qresource>
+</RCC>
